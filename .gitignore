@@ -163,6 +163,7 @@ keys/
 # Build output
 dist/
 build/
+store/
 
 # Test output
 coverage/

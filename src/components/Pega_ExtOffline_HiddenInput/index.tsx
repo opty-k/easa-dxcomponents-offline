@@ -3,8 +3,8 @@ import {
   withConfiguration
 } from '@pega/cosmos-react-core';
 
-import type { PConnFieldProps } from './PConnProps';
-import './create-nonce';
+import type { PConnFieldProps } from '../shared/PConnProps';
+import '../shared/create-nonce';
 
 import StyledPegaExtOfflineHiddenInputWrapper from './styles';
 
