@@ -45,6 +45,10 @@ Ensure you have access to the following in your system:
 
 Find the latest documentation on using **DX Component Builder** [here](https://docs.pega.com/bundle/constellation-dx-components/page/constellation-dx-components/custom-components/whats-new-constellation-dx-component-builder.html)
 
+## Caveats
+This library can contain only componenets which can work on mobile device while its offline. For any other component use other library (e.g. easa-dxcomponents).
+Componentr are selected fro offile use per library so we musn't add here these not working in offline.  
+
 # How to
 
 ## Setup
