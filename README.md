@@ -47,8 +47,10 @@ Find the latest documentation on using **DX Component Builder** [here](https://d
 
 # How to
 
-## setup
-1.1 git clone https://github.com/opty-k/easa-dxcomponents-offline.git
+## Setup
+```shell
+git clone https://github.com/opty-k/easa-dxcomponents-offline.git
+```
 1.2 cd easa-dxcomponents-offline
 1.3 npm install - NOTE: this will take several minutes 
 1.4 npm run createLib - accept proposed parameters, say "No" to "Would you like to update your code ?" 
