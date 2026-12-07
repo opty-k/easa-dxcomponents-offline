@@ -52,6 +52,8 @@ Componentr are selected fro offile use per library so we musn't add here these n
 # How to
 
 ## Setup
+1. Fork repository to your own GitHub account.
+2. Clone the fork
 ```shell
 git clone https://github.com/opty-k/easa-dxcomponents-offline.git
 ```
