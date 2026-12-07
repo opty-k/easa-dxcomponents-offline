@@ -55,19 +55,17 @@ Componentr are selected fro offile use per library so we musn't add here these n
 1. Fork repository to your own GitHub account.
 2. Clone the fork
 ```shell
-git clone https://github.com/opty-k/easa-dxcomponents-offline.git
+git clone https://github.com/<your-git-account>/easa-dxcomponents-offline.git
 ```
+3. setup project NOTE: this will take several minutes 
 ```shell
 cd easa-dxcomponents-offline
-```
-```shell
 npm install
 ```
-NOTE: above will take several minutes 
+4. create library, accept proposed parameters, say "No" to "Would you like to update your code ?" 
 ```shell
 npm run createLib
 ``` 
-for above accept proposed parameters, say "No" to "Would you like to update your code ?" 
 
 ## Changes - build/publish to PEGA
 Ensure correct ruleset/ruleset version is set in tasks.config.json, target app must be default app of operator 
