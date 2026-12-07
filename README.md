@@ -81,6 +81,7 @@ npm run publish
 ```
 
 ## Changes - pushing into repo  
+1. push into fork repository
 ```shell
 git add ...
 ```
@@ -90,3 +91,4 @@ git commit -m "commit message"
 ```shell
 git push origin main
 ```
+2. create a Pull Request to this repository
