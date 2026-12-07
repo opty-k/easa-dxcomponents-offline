@@ -44,3 +44,23 @@ Ensure you have access to the following in your system:
 ## Latest Documentation
 
 Find the latest documentation on using **DX Component Builder** [here](https://docs.pega.com/bundle/constellation-dx-components/page/constellation-dx-components/custom-components/whats-new-constellation-dx-component-builder.html)
+
+# How to
+
+## setup
+1.1 git clone https://github.com/opty-k/easa-dxcomponents-offline.git
+1.2 cd easa-dxcomponents-offline
+1.3 npm install - NOTE: this will take several minutes 
+1.4 npm run createLib - accept proposed parameters, say "No" to "Would you like to update your code ?" 
+
+## changes - build/publish to PEGA
+2.1 ensure correct ruleset/ruleset version is set in tasks.config.json
+2.2 target app must be default app of operator 
+2.3 npm run buildComponent
+2.4 npm run authenticate - this creates token valid about 1 hour 
+2.5 npm run publish 
+
+## changes - pushing into repo  
+3.1 git add ...
+3.2 git commit -m "commit message"
+3.3 git push origin main
