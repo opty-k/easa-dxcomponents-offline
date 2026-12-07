@@ -155,3 +155,19 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+####################
+
+keys/
+
+# Build output
+dist/
+build/
+
+# Test output
+coverage/
+
+# Temporary/cache files
+.cache/
+.tmp/
+temp/
