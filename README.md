@@ -57,17 +57,32 @@ cd easa-dxcomponents-offline
 ```shell
 npm install
 ```
-NOTE: this will take several minutes 
-1.4 npm run createLib - accept proposed parameters, say "No" to "Would you like to update your code ?" 
+NOTE: above will take several minutes 
+```shell
+npm run createLib
+``` 
+for above accept proposed parameters, say "No" to "Would you like to update your code ?" 
 
-## changes - build/publish to PEGA
-2.1 ensure correct ruleset/ruleset version is set in tasks.config.json
-2.2 target app must be default app of operator 
-2.3 npm run buildComponent
-2.4 npm run authenticate - this creates token valid about 1 hour 
-2.5 npm run publish 
+## Changes - build/publish to PEGA
+Ensure correct ruleset/ruleset version is set in tasks.config.json, target app must be default app of operator 
+```shell
+npm run buildComponent
+```
+```shell
+npm run authenticate
+``` 
+above creates token valid about 1 hour 
+```shell
+npm run publish 
+```
 
-## changes - pushing into repo  
-3.1 git add ...
-3.2 git commit -m "commit message"
-3.3 git push origin main
+## Changes - pushing into repo  
+```shell
+git add ...
+```
+```shell
+git commit -m "commit message"
+```
+```shell
+git push origin main
+```
