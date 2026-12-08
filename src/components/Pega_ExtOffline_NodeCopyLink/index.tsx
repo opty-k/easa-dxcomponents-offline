@@ -23,7 +23,7 @@ function PegaExtOfflineNodeCopyLink(props: PegaExtOfflineNodeCopyLinkProps) {
 	const pConn = getPConnect();
 	const pageReference = pConn.getPageReference();         // e.g. caseInfo.content.Checklist[0].CoveredParagraphs[1]
 	const match = pageReference.match(/\[(\d+)\]$/);
-	const pageIndex = match ? Number(match[1]) : undefined; // e.g. 1
+	const pageIndex = match ? Number(match[1]) : -1;        // e.g. 1
 	const i = pageReference.lastIndexOf('[');
 	const listReference = pageReference.substring(0, i);    // e.g. caseInfo.content.Checklist[0].CoveredParagraphs
 	const j = listReference.lastIndexOf('.');

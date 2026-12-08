@@ -35,5 +35,9 @@ export interface PConnFieldProps extends PConnProps {
   displayMode?: string,
   hideLabel: boolean,
   fieldMetadata?: any,
-  additionalProps?: any
+  additionalProps?: any,
+  readOnly: boolean,
+  required: boolean,
+  disabled: boolean,
+  testId: string
 }
