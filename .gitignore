@@ -164,6 +164,7 @@ keys/
 dist/
 build/
 store/
+Pega_ExtOffline/
 
 # Test output
 coverage/

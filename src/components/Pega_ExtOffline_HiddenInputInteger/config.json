@@ -32,7 +32,7 @@
         },
         {
             "format": "LABEL",
-            "label": "Pega_ExtOffline 0.0.1, Fri Nov 27 2026, 25.1.4-107085",
+            "label": "Pega_ExtOffline 0.0.1, Wed Dec 09 2026, 25.1.4-107085",
             "name": "PegaAboutData",
             "variant": "primary"
         }
@@ -42,7 +42,7 @@
         "isFormWidth": false,
         "isContainerWidth": false
     },
-    "buildDate": "2026-11-27T14:43:56.369Z",
+    "buildDate": "2026-12-09T12:57:51.915Z",
     "infinityVersion": "25.1.4-107085",
-    "packageCosmosVersion": "8.27.2"
+    "packageCosmosVersion": "8.21.21"
 }

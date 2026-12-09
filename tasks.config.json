@@ -4,7 +4,7 @@
     "export-relative-path": "Downloads",
     "server-config": {
         "rulesetName": "EASADXComponentsOffline",
-        "rulesetVersion": "01-01-05",
+        "rulesetVersion": "01-01-06",
         "sourceOfComponents": "Server",
         "devBuild": false,
         "devServerPort": "3030",
@@ -28,7 +28,7 @@
         "questions_askAlways": "",
         "questions_askNever": "",
         "questions_askOnce": "server,authService",
-        "questions_askedOnce": "",
+        "questions_askedOnce": "server,authService",
         "archiveRulesetName": "CustomDXArch",
         "archiveRulesetVersion": "01-01-01"
     },

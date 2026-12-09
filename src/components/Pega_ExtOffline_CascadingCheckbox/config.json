@@ -1,0 +1,196 @@
+{
+    "name": "Pega_ExtOffline_CascadingCheckbox",
+    "label": "Cascading Checkbox",
+    "description": "Cascading Checkbox",
+    "organization": "Pega",
+    "version": "0.0.1",
+    "library": "ExtOffline",
+    "componentKey": "Pega_ExtOffline_CascadingCheckbox",
+    "type": "Field",
+    "subtype": "Boolean",
+    "subtypeLabel": "Boolean",
+    "icon": "images/pz-checkbox-active.svg",
+    "properties": [
+        {
+            "name": "label",
+            "label": "Field label",
+            "format": "TEXT"
+        },
+        {
+            "name": "dependentCheckboxes",
+            "label": "Dependent Checkboxes",
+            "format": "TEXT"
+        },
+        {
+            "name": "labelOption",
+            "label": "Field label",
+            "format": "SELECT",
+            "defaultValue": "custom",
+            "visibility": "@PLATFORMNAME != 'launchpad'",
+            "source": [
+                {
+                    "key": "default",
+                    "value": "Default"
+                },
+                {
+                    "key": "custom",
+                    "value": "Custom"
+                }
+            ]
+        },
+        {
+            "name": "label",
+            "label": "Custom field label",
+            "format": "VALUEINPUT",
+            "required": true,
+            "ruleType": "Paragraph",
+            "visibility": "@PLATFORMNAME != 'launchpad'"
+        },
+        {
+            "name": "hideLabel",
+            "label": "Hide Label",
+            "format": "BOOLEAN"
+        },
+        {
+            "name": "readOnly",
+            "label": "Edit mode",
+            "format": "READONLY"
+        },
+        {
+            "label": "Column settings",
+            "format": "GROUP",
+            "visibility": "@VIEWTYPE == 'MultiRecordDisplayAsTable'",
+            "properties": [
+                {
+                    "name": "columnWidth",
+                    "label": "Column width",
+                    "format": "SELECT",
+                    "source": [
+                        {
+                            "key": "auto",
+                            "value": "Auto"
+                        },
+                        {
+                            "key": "custom",
+                            "value": "Custom"
+                        }
+                    ]
+                },
+                {
+                    "name": "width",
+                    "label": "Width (px)",
+                    "format": "NUMBER",
+                    "visibility": "$this.columnWidth == 'custom'"
+                }
+            ]
+        },
+        {
+            "label": "Input settings",
+            "format": "GROUP",
+            "visibility": "(!readOnly = true)",
+            "properties": [
+                {
+                    "name": "caption",
+                    "label": "Caption",
+                    "format": "TEXT",
+                    "useAsAuthoringLabel": true
+                },
+                {
+                    "name": "helperText",
+                    "label": "Helper text",
+                    "format": "TEXT"
+                }
+            ]
+        },
+        {
+            "label": "Read-only settings",
+            "format": "GROUP",
+            "properties": [
+                {
+                    "format": "SELECT",
+                    "name": "displayValue",
+                    "label": "Display Value",
+                    "defaultValue": "Yes/No",
+                    "localize": true,
+                    "splitValues": {
+                        "token": "/",
+                        "propertyNames": [
+                            "trueLabel",
+                            "falseLabel"
+                        ]
+                    },
+                    "source": [
+                        {
+                            "key": "Yes/No",
+                            "value": "Yes/No"
+                        },
+                        {
+                            "key": "True/False",
+                            "value": "True/False"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "label": "Conditions",
+            "format": "GROUP",
+            "properties": [
+                {
+                    "name": "required",
+                    "label": "Required",
+                    "format": "REQUIRED",
+                    "visibility": "(!readOnly = true)"
+                },
+                {
+                    "name": "disabled",
+                    "label": "Disabled",
+                    "format": "DISABLED",
+                    "visibility": "(!readOnly = true)"
+                },
+                {
+                    "name": "visibility",
+                    "label": "Visibility",
+                    "format": "VISIBILITY"
+                }
+            ]
+        },
+        {
+            "label": "Advanced",
+            "format": "GROUP",
+            "collapsible": true,
+            "properties": [
+                {
+                    "name": "testId",
+                    "label": "Test ID",
+                    "format": "TEXT",
+                    "ignorePattern": "[^-_\\p{N}\\p{L}]",
+                    "includeAnnotations": false
+                }
+            ]
+        },
+        {
+            "format": "LABEL",
+            "label": "About",
+            "name": "PegaAboutLabel",
+            "variant": "h3"
+        },
+        {
+            "format": "LABEL",
+            "label": "Pega_ExtOffline 0.0.1, Wed Dec 09 2026, 25.1.4-107085",
+            "name": "PegaAboutData",
+            "variant": "primary"
+        }
+    ],
+    "defaultConfig": {
+        "caption": "@L $this.label",
+        "trueLabel": "@L Yes",
+        "falseLabel": "@L No",
+        "detailFVLItem": true,
+        "isFormWidth": true,
+        "isContainerWidth": false
+    },
+    "buildDate": "2026-12-09T12:57:40.942Z",
+    "infinityVersion": "25.1.4-107085",
+    "packageCosmosVersion": "8.21.21"
+}
