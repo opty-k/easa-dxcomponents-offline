@@ -7,10 +7,10 @@ Can have specified list of dependent Boolean properties ("Dependent Checkboxes" 
 Beside that behaves like standard checkbox.
 
 ## Example
-.IsLabrador - configured with Dependent Checkboxes: .IsDog,.IsMammal,.IsAnimal
-.IsDog      - configured with Dependent Checkboxes: .IsMammal,.IsAnimal
-.IsMammal   - configured with Dependent Checkboxes: .IsAnimal
-.IsAnimal   - configured with no Dependent Checkboxes
+- .IsLabrador - configured with Dependent Checkboxes: .IsDog,.IsMammal,.IsAnimal
+- .IsDog      - configured with Dependent Checkboxes: .IsMammal,.IsAnimal
+- .IsMammal   - configured with Dependent Checkboxes: .IsAnimal
+- .IsAnimal   - configured with no Dependent Checkboxes
 
 when .IsDog selected - .IsMammal,.IsAnimal will be selected also
 when .IsDog unselected - .IsMammal,.IsAnimal will be unselected also
