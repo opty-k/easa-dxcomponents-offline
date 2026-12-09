@@ -1,15 +1,15 @@
-#Node Copy Link
+# Node Copy Link
 
-##Purpose
+## Purpose
 Renders link which - upon cliked - creates copy of current item and insert it within list next to it.
 
-##Why a custom component is required?
+## Why a custom component is required?
 There is no OOTB functionality for that, only one avaiable is creation of new empty item at the end of list.
 
-##Supported contexts
+## Supported contexts
 Embedded Page List, also lists inside lists - allows for creation copy of tree node.
 
-##Configuration
+## Configuration
 - value (property against which component is rendered) - should contain new item payload in JSON format e.g. {"ID": "1-1", "Title": "Item 1 (copy)", "Description": "Phasellus congue lacus eget neque.", "CopyIndicator": "true"}
 - displayLabel - text to be rendered as link label
 - tooltip - text to be rendered as link tooltip
@@ -17,5 +17,5 @@ Embedded Page List, also lists inside lists - allows for creation copy of tree n
 
 Be aware that above configuration paramaters depend on tree structure - especially insertIndex - so they need be recalculated when tree has been modifyied e.g. node copied
 
-##Known limitations
+## Known limitations
 Assumtion is that we copy only leaves - no support for copying of node witch children. 
