@@ -12,7 +12,7 @@ Beside that behaves like standard checkbox.
 - .IsMammal   - configured with Dependent Checkboxes: .IsAnimal
 - .IsAnimal   - configured with no Dependent Checkboxes
 
-when .IsDog selected - .IsMammal,.IsAnimal will be selected also
+when .IsDog selected - .IsMammal,.IsAnimal will be selected also  
 when .IsDog unselected - .IsMammal,.IsAnimal will be unselected also
 
 
